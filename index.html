@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<title>Reading Session</title>
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<div class="widget">
+
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+
+    <div class="title">
+        Reading Session
+    </div>
+
+    <div class="timer-wrapper">
+
+        <svg class="ring" viewBox="0 0 120 120">
+
+            <circle
+                class="ring-bg"
+                cx="60"
+                cy="60"
+                r="54"
+            />
+
+            <circle
+                class="ring-progress"
+                cx="60"
+                cy="60"
+                r="54"
+            />
+
+        </svg>
+
+        <div id="timer" class="timer">
+            00:00:00
+        </div>
+
+    </div>
+
+    <div id="quote" class="quote"></div>
+
+    <div class="controls">
+        <button id="startPause">
+            Start
+        </button>
+
+        <button id="reset">
+            Reset
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
